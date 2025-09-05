@@ -25,7 +25,7 @@ The task was to design, fabricate, assemble, and test a PCB using the **NE555 Ti
 The circuit was designed based on the NE555 timer in astable mode.  
 See the [schematic/](schematic) folder for full step-by-step design.
 
-![Schematic](schematic/schematic.png)
+![Schematic](schematic/schematic.JPG)
 
 ---
 
@@ -33,7 +33,7 @@ See the [schematic/](schematic) folder for full step-by-step design.
 The PCB layout was created from the schematic.  
 All Gerber files are included in the [gerber/](gerber) folder.
 
-![PCB Layout](pcb/pcb_layout.png)
+![PCB Layout](schematic/step2.JPG)
 
 ---
 
@@ -49,7 +49,7 @@ The complete Gerber files are provided so anyone can manufacture this PCB.
 3. Connect the 7.4V power supply (2×18650 cells)  
 4. Verify that the LEDs blink alternately  
 
-![Assembled PCB](photos/assembled_pcb.jpg)
+![Assembled PCB](photos/assembled_pcb_font.jpg)
 
 ---
 
